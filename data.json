@@ -4,7 +4,7 @@
   "html_head": "<meta name=\"google-site-verification\" content=\"vKZmxZQwhtknS1KE4RMreuHvpyqOHSSN0AiFVs0ueu8\" />\n<link rel=\"canonical\" href=\"https://brunospincasino.co.uk/\">\n\n",
   "template": "tupchiy",
   "language_code": "en-GB",
-  "allow_indexing": false,
+  "allow_indexing": true,
   "redirect_404s_to_homepage": true,
   "use_www_version": false,
   "breadcrumbs": false,
@@ -581,8 +581,8 @@
     }
   ],
   "url": "brunospincasino.co.uk",
-  "_generated_at": "2026-12-16T15:54:48.828Z",
+  "_generated_at": "2026-12-16T16:04:17.443Z",
   "_version": "1.0.0",
-  "_last_deploy": "2026-12-16T15:54:49.721Z",
-  "_deploy_trigger": "t6kc07"
+  "_last_deploy": "2026-12-16T16:04:18.488Z",
+  "_deploy_trigger": "eqdg7v"
 }
